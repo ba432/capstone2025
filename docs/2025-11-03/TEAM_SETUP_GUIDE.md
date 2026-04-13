@@ -27,7 +27,7 @@
    
    Update this line:
    ```
-   OPENAI_API_KEY=sk-proj-
+   OPENAI_API_KEY=
    ```
 
 4. **Start the Application**
