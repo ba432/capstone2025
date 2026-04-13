@@ -27,7 +27,7 @@
    
    Update this line:
    ```
-   OPENAI_API_KEY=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
+   OPENAI_API_KEY=sk-proj-
    ```
 
 4. **Start the Application**
