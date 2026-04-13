@@ -12,8 +12,8 @@ An AI-powered tutoring application for SAT preparation with parent progress moni
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/ldl7/2025_capstone.git
-   cd 2025_capstone
+   git clone https://github.com/ba432/capstone2025
+   cd capstone2025
    ```
 
 2. **Create environment file**
@@ -24,7 +24,6 @@ An AI-powered tutoring application for SAT preparation with parent progress moni
 3. **Edit `.env` and add your keys**
    ```
    OPENAI_API_KEY=sk-your-openai-api-key-here
-   SECRET_KEY=your-secret-key-for-jwt-tokens
    ```
 
 4. **Build and run with Docker**
